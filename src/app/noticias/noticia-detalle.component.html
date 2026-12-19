@@ -1,0 +1,6 @@
+<ActionBar [title]="noticia?.titulo || 'Detalle'"></ActionBar>
+
+<StackLayout class="page__content p-16">
+  <Label [text]="noticia?.titulo || 'No encontrada'" class="h1 mb-12"></Label>
+  <Label [text]="noticia?.resumen || ''" class="body" textWrap="true"></Label>
+</StackLayout>

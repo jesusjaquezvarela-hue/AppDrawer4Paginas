@@ -1,0 +1,16 @@
+<ActionBar class="action-bar">
+  <NavigationButton visibility="hidden"></NavigationButton>
+  <GridLayout columns="50, *">
+    <Label class="action-bar-title" text="Noticias" colSpan="2"></Label>
+    <Label class="fas" text="&#xf0c9;" (tap)="onDrawerButtonTap()"></Label>
+  </GridLayout>
+</ActionBar>
+
+<StackLayout class="page__content p-16">
+  <Label [text]="etiquetaPlataforma" class="h3 mb-12"></Label>
+
+  <StackLayout *ngFor="let item of noticiasLista" (tap)="irADetalle(item.id)" class="noticia-card p-12 mb-8">
+    <Label [text]="item.titulo" class="h2"></Label>
+    <Label [text]="item.resumen" class="body" textWrap="true"></Label>
+  </StackLayout>
+</StackLayout>
